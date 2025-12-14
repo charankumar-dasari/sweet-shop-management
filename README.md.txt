@@ -127,3 +127,15 @@ http://localhost:8080
 - **Username:** admin  
 - **Password:** admin123  
 - **Role:** ADMIN
+## 📸 Application Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### User Dashboard
+![User Dashboard](screenshots/user-dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+
