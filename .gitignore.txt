@@ -1,0 +1,11 @@
+# Backend (Eclipse / Spring Boot)
+backend/**/target/
+backend/**/.classpath
+backend/**/.project
+backend/**/.settings/
+
+# Frontend (VS Code)
+frontend/.vscode/
+
+# OS files
+.DS_Store

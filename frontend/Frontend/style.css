@@ -1,0 +1,15 @@
+body { font-family: "Segoe UI"; }
+
+.admin-badge {
+  background:#dc3545;
+  color:white;
+  padding:6px 12px;
+  border-radius:12px;
+}
+
+.user-badge {
+  background:#198754;
+  color:white;
+  padding:6px 12px;
+  border-radius:12px;
+}
